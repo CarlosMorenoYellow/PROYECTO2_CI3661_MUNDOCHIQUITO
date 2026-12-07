@@ -4,8 +4,8 @@ Herramienta en SWI-Prolog 9 para el juego de cartas *Duelo de Mostros* (CI-3661 
 
 ## Integrantes
 
-* **Persona 1:** [Nombre Apellido] — Carnet: [XX-XXXXX]
-* **Persona 2:** [Nombre Apellido] — Carnet: [XX-XXXXX]
+* **Integrante 1:** Carlos Moreno — Carnet: [21-10409]
+* **Integrante 2:** Ricardo Garcia — Carnet: [20-10274]
 
 ## Requisitos
 
