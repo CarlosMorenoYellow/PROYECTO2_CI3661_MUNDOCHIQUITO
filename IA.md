@@ -12,6 +12,7 @@ Se utilizo un asistente de inteligencia artificial dentro de un entorno de desar
 - Identificar inconsistencias entre el código, el enunciado y los documentos entregados.
 - Proponer casos de prueba y revisar errores de compilación en el momento de construir el proyecto.
 - Apoyo para la creacion y revision de algunas funciones en varios archivos del motor.
+- Apoyo para desarrollar y probar la validacion del mazo y la traduccion de consultas en espanol, incluyendo la DCG, sus pruebas y decisiones de arquitectura. 
 
 El codigo Prolog fue desarrollado y revisado por los integrantes del equipo con apoyo de la inteligencia artificial Las propuestas del asistente se contrastaron con el proyecto, se compilaron y se modificaron cuando no coincidían con el comportamiento requerido.
 

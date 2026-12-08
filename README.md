@@ -4,8 +4,8 @@ Herramienta en SWI-Prolog 9 para el juego de cartas *Duelo de Mostros* (CI-3661 
 
 ## Integrantes
 
-* **Persona 1:** [Nombre Apellido] — Carnet: [XX-XXXXX]
-* **Persona 2:** [Nombre Apellido] — Carnet: [XX-XXXXX]
+* **Integrante 1:** Carlos Moreno — Carnet: [21-10409]
+* **Integrante 2:** Ricardo Garcia — Carnet: [20-10274]
 
 ## Requisitos
 
@@ -76,3 +76,31 @@ Pruebas propias del equipo:
 ```bash
 swipl -g run_tests -t halt pruebas.pl
 ```
+
+## Consultas en español
+
+`leer_consulta/2` traduce consultas reconocidas a términos Prolog; no ejecuta
+texto libre. Algunos ejemplos:
+
+```prolog
+?- leer_consulta("ternas con kyubey", Q).
+Q = ternas(kyubey).
+
+?- leer_consulta("puentes de madoka a homura", Q).
+Q = puentes(madoka, homura).
+
+?- leer_consulta("cadena de kyubey a walpurgis", Q).
+Q = cadena(kyubey, walpurgis).
+
+?- leer_consulta("cartas con nivel mayor que 5 y no atributo oscuridad", Q).
+Q = cartas(nivel > 5 y no atributo = oscuridad).
+
+?- leer_consulta("cuántas cartas con atributo luz", Q).
+Q = cuantas(atributo = luz).
+```
+
+Las condiciones admiten `no`, `y` y `o` (en ese orden de precedencia), además
+de comparaciones de igualdad/desigualdad para atributos y comparaciones
+numéricas para nivel y poder. `cartas/2` devuelve los nombres ordenados y sin
+repeticiones; `errores_mazo/1` lista los problemas detectados y `mazo_valido/0`
+solo tiene éxito si no hay ninguno.
